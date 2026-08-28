@@ -1,0 +1,113 @@
+/*
+ * Dark Luxury — Inline Style Overrides
+ * CSS !important beats inline JSX style props.
+ * Import this AFTER index.css in main.jsx
+ */
+
+/* ── All select elements dark ── */
+select {
+  background: var(--elevated) !important;
+  color: var(--ivory) !important;
+  border-color: var(--rim) !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+/* ── All inputs and textareas dark ── */
+input:not([type="checkbox"]):not([type="radio"]):not([type="color"]) {
+  background: var(--elevated) !important;
+  color: var(--ivory) !important;
+  border-color: var(--rim) !important;
+}
+
+/* ── Date input calendar icon tint ── */
+input[type="date"] {
+  color-scheme: dark !important;
+}
+
+/* ── Any hardcoded white backgrounds ── */
+[style*="background: white"],
+[style*="background:white"],
+[style*="background: rgb(255, 255, 255)"] {
+  background: var(--elevated) !important;
+  color: var(--ivory-dim) !important;
+}
+
+/* ── Buttons with white background ── */
+button[style*="background: white"],
+button[style*="background:white"] {
+  background: transparent !important;
+  color: var(--fog) !important;
+  border-color: var(--rim) !important;
+}
+
+/* ── Light danger/warning cards (#fff5f5) ── */
+[style*="background: #fff5f5"],
+[style*="background:#fff5f5"] {
+  background: var(--danger-bg) !important;
+  border-color: var(--danger) !important;
+}
+
+/* ── Old DM Serif Display headings → Playfair ── */
+[style*="DM Serif Display"] {
+  font-family: 'Playfair Display', serif !important;
+  color: var(--ivory) !important;
+}
+
+/* ── Old DM Sans font references ── */
+[style*="DM Sans"] {
+  font-family: 'Jost', sans-serif !important;
+}
+
+/* ── Inline border references using old light values ── */
+[style*="1.5px solid var(--border)"] {
+  border-color: var(--rim) !important;
+}
+
+/* ── Muted text colour ── */
+[style*="color: var(--muted)"],
+[style*="color:var(--muted)"] {
+  color: var(--fog) !important;
+}
+
+/* ── Inline bg references to var(--bg) ── */
+[style*="background: var(--bg)"],
+[style*="background:var(--bg)"] {
+  background: var(--surface) !important;
+}
+
+/* ── Inline accent2 references ── */
+[style*="background: var(--accent2)"],
+[style*="background:var(--accent2)"] {
+  background: rgba(201,168,76,0.08) !important;
+  color: var(--gold) !important;
+}
+
+/* ── Matching orders clickable row ── */
+div[style*="cursor: pointer"][style*="background: white"] {
+  background: var(--elevated) !important;
+  border-color: var(--rim) !important;
+}
+div[style*="cursor: pointer"][style*="background: white"]:hover {
+  background: rgba(201,168,76,0.06) !important;
+}
+
+/* ── Ensure card backgrounds from inline styles ── */
+.card { 
+  background: var(--panel) !important;
+  border-color: var(--rim) !important;
+}
+
+/* ── Inline table styles ── */
+table[style] tr[style*="background: var(--bg)"] td,
+table[style] thead tr[style*="background"] th {
+  background: var(--surface) !important;
+  color: var(--fog) !important;
+}
+
+/* ── Inline hr/divider references ── */
+[style*="borderBottom: 1px solid var(--border)"],
+[style*="border-bottom: 1px solid var(--border)"],
+[style*="borderTop: 1px solid var(--border)"] {
+  border-color: var(--rim) !important;
+}
